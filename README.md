@@ -439,4 +439,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Prateek-Sh1/leetCode-Questions/tree/master/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Prateek-Sh1/leetCode-Questions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
