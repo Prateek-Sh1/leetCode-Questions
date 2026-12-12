@@ -448,5 +448,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/Prateek-Sh1/leetCode-Questions/tree/master/0997-find-the-town-judge) |
+| [1615-maximal-network-rank](https://github.com/Prateek-Sh1/leetCode-Questions/tree/master/1615-maximal-network-rank) |
 | [1791-find-center-of-star-graph](https://github.com/Prateek-Sh1/leetCode-Questions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
